@@ -1,0 +1,34 @@
+# Data files 
+*.csv
+*.xlsx
+*.json
+data/USvideos.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+*.so
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Models (too large)
+*.pkl
+*.joblib
+*.h5
+models/*.pkl
+
+# API Keys (never upload!)
+.env
+*_API_KEY*
