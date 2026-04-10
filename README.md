@@ -111,11 +111,6 @@ source venv/bin/activate  # Windows: venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-### Download Data
-
-1. Download dataset from [Kaggle](https://www.kaggle.com/datasets/datasnaek/youtube-new)
-2. Place `USvideos.csv` in the `data/` folder
-
 ### Run Notebooks
 
 Open notebooks in order using Jupyter or VS Code:
@@ -166,13 +161,21 @@ jupyter notebook notebooks/01_EDA.ipynb
 - Hypothesis: Optimized titles improve click-through rate
 - Metric: CTR, average view duration
 
-## Skills needed
-- Exploratory Data Analysis & Statistical Analysis
-- Feature Engineering & Data Preprocessing
-- Supervised Learning (Classification & Regression)
-- Unsupervised Learning (Clustering)
-- Time Series Forecasting
-- Deep Learning (LSTM Neural Networks)
-- Natural Language Processing (Word2Vec)
-- Large Language Model Integration (LangChain)
+## Interactive Dashboard
+
+To translate quantitative findings into actionable business insights, this project includes an interactive Streamlit dashboard for promotion budget allocation.
+
+### Dashboard modules
+- Executive summary with KPI cards
+- Investment decision framework
+- Category ROI explorer
+- Promotion timing analysis
+- Hybrid vs single-category comparison
+- Trend forecast panel
+- Recommendation generator
+
+### Run locally
+```bash
+streamlit run app.py
+
 
